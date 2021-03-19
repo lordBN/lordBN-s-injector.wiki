@@ -1,0 +1,1 @@
+if av detect this as virus please allow on device this is safe av detect this as virus because this use lib that ijnect dlls
